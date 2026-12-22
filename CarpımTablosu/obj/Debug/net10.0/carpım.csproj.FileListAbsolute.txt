@@ -1,0 +1,16 @@
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\obj\Debug\net10.0\carpım.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\obj\Debug\net10.0\carpım.AssemblyInfoInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\obj\Debug\net10.0\carpım.AssemblyInfo.cs
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\obj\Debug\net10.0\carpım.csproj.CoreCompileInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\bin\Debug\net10.0\carpım.exe
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\bin\Debug\net10.0\carpım.deps.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\bin\Debug\net10.0\carpım.runtimeconfig.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\bin\Debug\net10.0\carpım.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\bin\Debug\net10.0\carpım.pdb
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\obj\Debug\net10.0\carpım.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\obj\Debug\net10.0\refint\carpım.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\obj\Debug\net10.0\carpım.pdb
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\obj\Debug\net10.0\carpım.genruntimeconfig.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\obj\Debug\net10.0\ref\carpım.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\obj\Debug\net10.0\carpım.csproj.Up2Date
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\carpım\bin\Debug\net10.0\carpım.runtimeconfig.dev.json

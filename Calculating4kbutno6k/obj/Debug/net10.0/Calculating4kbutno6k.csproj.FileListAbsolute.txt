@@ -1,0 +1,15 @@
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\bin\Debug\net10.0\Calculating4kbutno6k.exe
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\bin\Debug\net10.0\Calculating4kbutno6k.deps.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\bin\Debug\net10.0\Calculating4kbutno6k.runtimeconfig.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\bin\Debug\net10.0\Calculating4kbutno6k.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\bin\Debug\net10.0\Calculating4kbutno6k.pdb
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\obj\Debug\net10.0\Calculating4kbutno6k.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\obj\Debug\net10.0\Calculating4kbutno6k.AssemblyInfoInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\obj\Debug\net10.0\Calculating4kbutno6k.AssemblyInfo.cs
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\obj\Debug\net10.0\Calculating4kbutno6k.csproj.CoreCompileInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\obj\Debug\net10.0\Calculating4kbutno6k.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\obj\Debug\net10.0\refint\Calculating4kbutno6k.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\obj\Debug\net10.0\Calculating4kbutno6k.pdb
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\obj\Debug\net10.0\Calculating4kbutno6k.genruntimeconfig.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\obj\Debug\net10.0\ref\Calculating4kbutno6k.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\Calculating4kbutno6k\obj\Debug\net10.0\Calculat.14EC4C37.Up2Date
