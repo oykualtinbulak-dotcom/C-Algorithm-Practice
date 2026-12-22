@@ -1,0 +1,16 @@
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\bin\Debug\net10.0\ZodiaCalculating.exe
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\bin\Debug\net10.0\ZodiaCalculating.deps.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\bin\Debug\net10.0\ZodiaCalculating.runtimeconfig.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\bin\Debug\net10.0\ZodiaCalculating.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\bin\Debug\net10.0\ZodiaCalculating.pdb
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\obj\Debug\net10.0\ZodiaCalculating.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\obj\Debug\net10.0\ZodiaCalculating.AssemblyInfoInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\obj\Debug\net10.0\ZodiaCalculating.AssemblyInfo.cs
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\obj\Debug\net10.0\ZodiaCalculating.csproj.CoreCompileInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\obj\Debug\net10.0\ZodiaCalculating.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\obj\Debug\net10.0\refint\ZodiaCalculating.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\obj\Debug\net10.0\ZodiaCalculating.pdb
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\obj\Debug\net10.0\ZodiaCalculating.genruntimeconfig.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\obj\Debug\net10.0\ref\ZodiaCalculating.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\obj\Debug\net10.0\ZodiaCal.98775D2A.Up2Date
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ZodiaCalculating\bin\Debug\net10.0\ZodiaCalculating.runtimeconfig.dev.json
