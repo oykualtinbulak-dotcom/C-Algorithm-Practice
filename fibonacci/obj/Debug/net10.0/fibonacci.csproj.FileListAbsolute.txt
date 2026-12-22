@@ -1,0 +1,16 @@
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\bin\Debug\net10.0\fibonacci.exe
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\bin\Debug\net10.0\fibonacci.deps.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\bin\Debug\net10.0\fibonacci.runtimeconfig.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\bin\Debug\net10.0\fibonacci.runtimeconfig.dev.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\bin\Debug\net10.0\fibonacci.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\bin\Debug\net10.0\fibonacci.pdb
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\obj\Debug\net10.0\fibonacci.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\obj\Debug\net10.0\fibonacci.AssemblyInfoInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\obj\Debug\net10.0\fibonacci.AssemblyInfo.cs
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\obj\Debug\net10.0\fibonacci.csproj.CoreCompileInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\obj\Debug\net10.0\fibonacci.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\obj\Debug\net10.0\refint\fibonacci.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\obj\Debug\net10.0\fibonacci.pdb
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\obj\Debug\net10.0\fibonacci.genruntimeconfig.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\obj\Debug\net10.0\ref\fibonacci.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\fibonacci\obj\Debug\net10.0\fibonacci.csproj.Up2Date

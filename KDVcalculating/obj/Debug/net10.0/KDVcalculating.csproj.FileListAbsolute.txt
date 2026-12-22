@@ -1,0 +1,15 @@
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\bin\Debug\net10.0\KDVcalculating.exe
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\bin\Debug\net10.0\KDVcalculating.deps.json
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\bin\Debug\net10.0\KDVcalculating.runtimeconfig.json
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\bin\Debug\net10.0\KDVcalculating.dll
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\bin\Debug\net10.0\KDVcalculating.pdb
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\obj\Debug\net10.0\KDVcalculating.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\obj\Debug\net10.0\KDVcalculating.AssemblyInfoInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\obj\Debug\net10.0\KDVcalculating.AssemblyInfo.cs
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\obj\Debug\net10.0\KDVcalculating.csproj.CoreCompileInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\obj\Debug\net10.0\KDVcalculating.dll
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\obj\Debug\net10.0\refint\KDVcalculating.dll
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\obj\Debug\net10.0\KDVcalculating.pdb
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\obj\Debug\net10.0\KDVcalculating.genruntimeconfig.cache
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\obj\Debug\net10.0\ref\KDVcalculating.dll
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\KDVcalculating\obj\Debug\net10.0\KDVcalcu.CE64A947.Up2Date
