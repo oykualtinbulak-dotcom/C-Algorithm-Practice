@@ -1,0 +1,15 @@
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\bin\Debug\net10.0\OrderProduct.exe
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\bin\Debug\net10.0\OrderProduct.deps.json
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\bin\Debug\net10.0\OrderProduct.runtimeconfig.json
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\bin\Debug\net10.0\OrderProduct.dll
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\bin\Debug\net10.0\OrderProduct.pdb
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\obj\Debug\net10.0\OrderProduct.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\obj\Debug\net10.0\OrderProduct.AssemblyInfoInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\obj\Debug\net10.0\OrderProduct.AssemblyInfo.cs
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\obj\Debug\net10.0\OrderProduct.csproj.CoreCompileInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\obj\Debug\net10.0\OrderProduct.dll
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\obj\Debug\net10.0\refint\OrderProduct.dll
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\obj\Debug\net10.0\OrderProduct.pdb
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\obj\Debug\net10.0\OrderProduct.genruntimeconfig.cache
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\obj\Debug\net10.0\ref\OrderProduct.dll
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\OrderProduct\obj\Debug\net10.0\OrderPro.734598F4.Up2Date
