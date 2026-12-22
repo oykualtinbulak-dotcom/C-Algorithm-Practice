@@ -1,0 +1,15 @@
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\bin\Debug\net10.0\AreaFieldRegtengalarandSquareandTriangle.exe
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\bin\Debug\net10.0\AreaFieldRegtengalarandSquareandTriangle.deps.json
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\bin\Debug\net10.0\AreaFieldRegtengalarandSquareandTriangle.runtimeconfig.json
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\bin\Debug\net10.0\AreaFieldRegtengalarandSquareandTriangle.dll
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\bin\Debug\net10.0\AreaFieldRegtengalarandSquareandTriangle.pdb
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\obj\Debug\net10.0\AreaFieldRegtengalarandSquareandTriangle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\obj\Debug\net10.0\AreaFieldRegtengalarandSquareandTriangle.AssemblyInfoInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\obj\Debug\net10.0\AreaFieldRegtengalarandSquareandTriangle.AssemblyInfo.cs
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\obj\Debug\net10.0\AreaFieldRegtengalarandSquareandTriangle.csproj.CoreCompileInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\obj\Debug\net10.0\AreaFieldRegtengalarandSquareandTriangle.dll
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\obj\Debug\net10.0\refint\AreaFieldRegtengalarandSquareandTriangle.dll
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\obj\Debug\net10.0\AreaFieldRegtengalarandSquareandTriangle.pdb
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\obj\Debug\net10.0\AreaFieldRegtengalarandSquareandTriangle.genruntimeconfig.cache
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\obj\Debug\net10.0\ref\AreaFieldRegtengalarandSquareandTriangle.dll
+C:\Users\Elif\OneDrive\Masaüstü\PC ÖYKÜ\AreaFieldRegtengalarandSquareandTriangle\obj\Debug\net10.0\AreaFiel.1D10CB6F.Up2Date

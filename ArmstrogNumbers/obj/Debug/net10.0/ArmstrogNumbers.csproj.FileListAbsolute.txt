@@ -1,0 +1,16 @@
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\bin\Debug\net10.0\ArmstrogNumbers.exe
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\bin\Debug\net10.0\ArmstrogNumbers.deps.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\bin\Debug\net10.0\ArmstrogNumbers.runtimeconfig.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\bin\Debug\net10.0\ArmstrogNumbers.runtimeconfig.dev.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\bin\Debug\net10.0\ArmstrogNumbers.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\bin\Debug\net10.0\ArmstrogNumbers.pdb
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\obj\Debug\net10.0\ArmstrogNumbers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\obj\Debug\net10.0\ArmstrogNumbers.AssemblyInfoInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\obj\Debug\net10.0\ArmstrogNumbers.AssemblyInfo.cs
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\obj\Debug\net10.0\ArmstrogNumbers.csproj.CoreCompileInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\obj\Debug\net10.0\ArmstrogNumbers.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\obj\Debug\net10.0\refint\ArmstrogNumbers.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\obj\Debug\net10.0\ArmstrogNumbers.pdb
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\obj\Debug\net10.0\ArmstrogNumbers.genruntimeconfig.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\obj\Debug\net10.0\ref\ArmstrogNumbers.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\ArmstrogNumbers\obj\Debug\net10.0\Armstrog.04B65FDC.Up2Date
