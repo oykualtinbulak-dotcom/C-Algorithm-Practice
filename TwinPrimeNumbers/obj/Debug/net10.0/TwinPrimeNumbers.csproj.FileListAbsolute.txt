@@ -1,0 +1,16 @@
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\obj\Debug\net10.0\TwinPrimeNumbers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\obj\Debug\net10.0\TwinPrimeNumbers.AssemblyInfoInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\obj\Debug\net10.0\TwinPrimeNumbers.AssemblyInfo.cs
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\obj\Debug\net10.0\TwinPrimeNumbers.csproj.CoreCompileInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\bin\Debug\net10.0\TwinPrimeNumbers.exe
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\bin\Debug\net10.0\TwinPrimeNumbers.deps.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\bin\Debug\net10.0\TwinPrimeNumbers.runtimeconfig.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\bin\Debug\net10.0\TwinPrimeNumbers.runtimeconfig.dev.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\bin\Debug\net10.0\TwinPrimeNumbers.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\bin\Debug\net10.0\TwinPrimeNumbers.pdb
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\obj\Debug\net10.0\TwinPrimeNumbers.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\obj\Debug\net10.0\refint\TwinPrimeNumbers.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\obj\Debug\net10.0\TwinPrimeNumbers.pdb
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\obj\Debug\net10.0\TwinPrimeNumbers.genruntimeconfig.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\obj\Debug\net10.0\ref\TwinPrimeNumbers.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\TwinPrimeNumbers\obj\Debug\net10.0\TwinPrim.C5E4461E.Up2Date

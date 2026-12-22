@@ -1,0 +1,4 @@
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\SingularProgram\obj\Debug\net10.0\SingularProgram.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\SingularProgram\obj\Debug\net10.0\SingularProgram.AssemblyInfoInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\SingularProgram\obj\Debug\net10.0\SingularProgram.AssemblyInfo.cs
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\SingularProgram\obj\Debug\net10.0\SingularProgram.csproj.CoreCompileInputs.cache

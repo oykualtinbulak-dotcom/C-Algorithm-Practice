@@ -1,0 +1,16 @@
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\obj\Debug\net10.0\tau.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\obj\Debug\net10.0\tau.AssemblyInfoInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\obj\Debug\net10.0\tau.AssemblyInfo.cs
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\obj\Debug\net10.0\tau.csproj.CoreCompileInputs.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\bin\Debug\net10.0\tau.exe
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\bin\Debug\net10.0\tau.deps.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\bin\Debug\net10.0\tau.runtimeconfig.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\bin\Debug\net10.0\tau.runtimeconfig.dev.json
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\bin\Debug\net10.0\tau.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\bin\Debug\net10.0\tau.pdb
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\obj\Debug\net10.0\tau.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\obj\Debug\net10.0\refint\tau.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\obj\Debug\net10.0\tau.pdb
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\obj\Debug\net10.0\tau.genruntimeconfig.cache
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\obj\Debug\net10.0\ref\tau.dll
+C:\Users\Elif\OneDrive\Masaüstü\projelerim C#\tau\obj\Debug\net10.0\tau.csproj.Up2Date
